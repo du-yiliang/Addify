@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/drawable_search_result_background.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/drawable/search_result_background.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/menu_main_menu.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/layout_activity_main.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/layout_item_product.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/layout_activity_add_edit_product.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/layout/activity_add_edit_product.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/layout_activity_scan_barcode.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/layout/activity_scan_barcode.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/xml_backup_rules.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-merged_res-34:/drawable_spinner_background.xml.flat",
+        "source": "com.example.inventorypos.app-main-35:/drawable/spinner_background.xml"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-mergeDebugResources-33:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-mergeDebugResources-33:\\layout\\activity_add_edit_product.xml",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\activity_add_edit_product.xml"
+    },
+    {
+        "merged": "com.example.inventorypos.app-mergeDebugResources-33:/layout/activity_add_edit_product.xml",
+        "source": "com.example.inventorypos.app-main-36:/layout/activity_add_edit_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-mergeDebugResources-33:\\layout\\item_product.xml",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-mergeDebugResources-33:\\layout\\activity_scan_barcode.xml",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\activity_scan_barcode.xml"
+    }
+]

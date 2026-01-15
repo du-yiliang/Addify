@@ -1,0 +1,37 @@
+com.example.inventorypos.app-lifecycle-livedata-core-2.5.1-0 C:\Users\duyiliang\.gradle\caches\transforms-3\10be67d365014cf11c6a696fa0759cdf\transformed\lifecycle-livedata-core-2.5.1\res
+com.example.inventorypos.app-coordinatorlayout-1.1.0-1 C:\Users\duyiliang\.gradle\caches\transforms-3\139e590af6923d81747f01cfad5edf73\transformed\coordinatorlayout-1.1.0\res
+com.example.inventorypos.app-sqlite-framework-2.3.1-2 C:\Users\duyiliang\.gradle\caches\transforms-3\2cfb80a43e2ff3b899d300fb54b9f066\transformed\sqlite-framework-2.3.1\res
+com.example.inventorypos.app-emoji2-1.2.0-3 C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\res
+com.example.inventorypos.app-annotation-experimental-1.3.0-4 C:\Users\duyiliang\.gradle\caches\transforms-3\390fa600097b3c88e1c5f1ef4d47c3bb\transformed\annotation-experimental-1.3.0\res
+com.example.inventorypos.app-appcompat-1.6.1-5 C:\Users\duyiliang\.gradle\caches\transforms-3\3e050352d50c5db8d7ab581b0a5992da\transformed\appcompat-1.6.1\res
+com.example.inventorypos.app-recyclerview-1.1.0-6 C:\Users\duyiliang\.gradle\caches\transforms-3\49ab4dca2fc443cbb9875024dcb20ea4\transformed\recyclerview-1.1.0\res
+com.example.inventorypos.app-zxing-android-embedded-4.3.0-7 C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\res
+com.example.inventorypos.app-core-1.9.0-8 C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\res
+com.example.inventorypos.app-activity-1.6.0-9 C:\Users\duyiliang\.gradle\caches\transforms-3\6955998462c87de49ccb560d6965b759\transformed\activity-1.6.0\res
+com.example.inventorypos.app-savedstate-1.2.0-10 C:\Users\duyiliang\.gradle\caches\transforms-3\7286906294287258d538ebe09ab6f531\transformed\savedstate-1.2.0\res
+com.example.inventorypos.app-room-ktx-2.5.2-11 C:\Users\duyiliang\.gradle\caches\transforms-3\806069f8edae7a7edb923513855c0d67\transformed\room-ktx-2.5.2\res
+com.example.inventorypos.app-emoji2-views-helper-1.2.0-12 C:\Users\duyiliang\.gradle\caches\transforms-3\86d8d799734461d067ab285aa464f9d7\transformed\emoji2-views-helper-1.2.0\res
+com.example.inventorypos.app-sqlite-2.3.1-13 C:\Users\duyiliang\.gradle\caches\transforms-3\9386466166005a9ce837dfc0b8c9bcf9\transformed\sqlite-2.3.1\res
+com.example.inventorypos.app-material-1.9.0-14 C:\Users\duyiliang\.gradle\caches\transforms-3\96ca2b09e9bc10b8106dff9922581adb\transformed\material-1.9.0\res
+com.example.inventorypos.app-lifecycle-runtime-2.5.1-15 C:\Users\duyiliang\.gradle\caches\transforms-3\9d4fccaa89363acf4f58ade466f254d9\transformed\lifecycle-runtime-2.5.1\res
+com.example.inventorypos.app-lifecycle-viewmodel-2.5.1-16 C:\Users\duyiliang\.gradle\caches\transforms-3\aba10e0500827160e8d30b4a59f8b14c\transformed\lifecycle-viewmodel-2.5.1\res
+com.example.inventorypos.app-transition-1.2.0-17 C:\Users\duyiliang\.gradle\caches\transforms-3\b2a376e46d33e482719393ec26529f23\transformed\transition-1.2.0\res
+com.example.inventorypos.app-appcompat-resources-1.6.1-18 C:\Users\duyiliang\.gradle\caches\transforms-3\b2c8560c72772e9043a94629faec1c24\transformed\appcompat-resources-1.6.1\res
+com.example.inventorypos.app-core-ktx-1.9.0-19 C:\Users\duyiliang\.gradle\caches\transforms-3\b8a57c27544184c0402f50e087ac51d9\transformed\core-ktx-1.9.0\res
+com.example.inventorypos.app-lifecycle-process-2.4.1-20 C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\res
+com.example.inventorypos.app-fragment-1.3.6-21 C:\Users\duyiliang\.gradle\caches\transforms-3\bdb0b8d616f633eef4a0aaefdbbaf987\transformed\fragment-1.3.6\res
+com.example.inventorypos.app-drawerlayout-1.1.1-22 C:\Users\duyiliang\.gradle\caches\transforms-3\c1373e81766a0f2bf048c8651cecce3b\transformed\drawerlayout-1.1.1\res
+com.example.inventorypos.app-startup-runtime-1.1.1-23 C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\res
+com.example.inventorypos.app-room-runtime-2.5.2-24 C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\res
+com.example.inventorypos.app-constraintlayout-2.1.4-25 C:\Users\duyiliang\.gradle\caches\transforms-3\e8c0283c61e44847dfd638aa92d3d48e\transformed\constraintlayout-2.1.4\res
+com.example.inventorypos.app-viewpager2-1.0.0-26 C:\Users\duyiliang\.gradle\caches\transforms-3\f0a3d342488a5c0d76a3e3f0273d9a37\transformed\viewpager2-1.0.0\res
+com.example.inventorypos.app-cardview-1.0.0-27 C:\Users\duyiliang\.gradle\caches\transforms-3\f4c2daa887ab9f39caba20a119bf778b\transformed\cardview-1.0.0\res
+com.example.inventorypos.app-lifecycle-viewmodel-savedstate-2.5.1-28 C:\Users\duyiliang\.gradle\caches\transforms-3\ff67579d9bc1c94e7941f657a5da568e\transformed\lifecycle-viewmodel-savedstate-2.5.1\res
+com.example.inventorypos.app-pngs-29 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\build\generated\res\pngs\release
+com.example.inventorypos.app-resValues-30 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\build\generated\res\resValues\release
+com.example.inventorypos.app-rs-31 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\build\generated\res\rs\release
+com.example.inventorypos.app-mergeReleaseResources-32 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.example.inventorypos.app-mergeReleaseResources-33 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.example.inventorypos.app-merged_res-34 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\build\intermediates\merged_res\release
+com.example.inventorypos.app-main-35 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\res
+com.example.inventorypos.app-release-36 C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\release\res

@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\menu_main_menu.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\menu\\main_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\drawable_search_result_background.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\drawable\\search_result_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\layout_activity_scan_barcode.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\activity_scan_barcode.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\drawable_stock_control_background.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\drawable\\stock_control_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\drawable_circle_button_gray.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\drawable\\circle_button_gray.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\layout_activity_add_edit_product.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\activity_add_edit_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\drawable_circle_button_teal.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\drawable\\circle_button_teal.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-merged_res-34:\\drawable_spinner_background.xml.flat",
+        "source": "C:\\Users\\duyiliang\\.gradle\\daemon\\7.5\\com.example.inventorypos.app-main-36:\\drawable\\spinner_background.xml"
+    }
+]

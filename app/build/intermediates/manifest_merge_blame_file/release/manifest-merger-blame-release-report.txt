@@ -1,0 +1,192 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.inventorypos"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:5:5-65
+11-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:5:22-62
+12
+13    <uses-feature
+13-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:6:5-85
+14        android:name="android.hardware.camera"
+14-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:6:19-57
+15        android:required="false" />
+15-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:6:58-82
+16
+17    <uses-permission
+17-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:7:5-103
+18        android:name="android.permission.READ_MEDIA_IMAGES"
+18-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:7:22-73
+19        android:maxSdkVersion="33" />
+19-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:7:74-100
+20    <uses-permission
+20-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:8:5-102
+21        android:name="android.permission.READ_MEDIA_VIDEO"
+21-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:8:22-72
+22        android:maxSdkVersion="33" />
+22-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:8:73-99
+23    <uses-permission
+23-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:9:5-102
+24        android:name="android.permission.READ_MEDIA_AUDIO"
+24-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:9:22-72
+25        android:maxSdkVersion="33" />
+25-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:9:73-99
+26    <uses-permission
+26-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:10:5-107
+27        android:name="android.permission.READ_EXTERNAL_STORAGE"
+27-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:10:22-77
+28        android:maxSdkVersion="32" />
+28-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:10:78-104
+29
+30    <permission
+30-->[androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+31        android:name="com.example.inventorypos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.example.inventorypos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+35
+36    <uses-feature
+36-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+37        android:name="android.hardware.camera.front"
+37-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+38        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+38-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+39    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+40    <uses-feature
+40-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+41        android:name="android.hardware.camera.autofocus"
+41-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+42        android:required="false" />
+42-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+43    <uses-feature
+43-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+44        android:name="android.hardware.camera.flash"
+44-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+45        android:required="false" />
+45-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+46    <uses-feature
+46-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+47        android:name="android.hardware.screen.landscape"
+47-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+48        android:required="false" />
+48-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+49    <uses-feature
+49-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+50        android:name="android.hardware.wifi"
+50-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+51        android:required="false" />
+51-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+52
+53    <application
+53-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:12:5-44:19
+54        android:allowBackup="false"
+54-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:13:9-36
+55        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+55-->[androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+56        android:icon="@android:drawable/sym_def_app_icon"
+56-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:14:9-58
+57        android:label="@string/app_name"
+57-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:15:9-41
+58        android:requestLegacyExternalStorage="true"
+58-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:18:9-52
+59        android:supportsRtl="true"
+59-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:16:9-35
+60        android:theme="@style/Theme.InventoryPOS" >
+60-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:17:9-50
+61        <activity
+61-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:21:9-30:20
+62            android:name="com.example.inventorypos.MainActivity"
+62-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:22:13-41
+63            android:exported="true"
+63-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:23:13-36
+64            android:screenOrientation="portrait" >
+64-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:24:13-49
+65            <intent-filter>
+65-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:25:13-29:29
+66                <action android:name="android.intent.action.MAIN" />
+66-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:26:17-69
+66-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:26:25-66
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:28:17-77
+68-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:28:27-74
+69            </intent-filter>
+70        </activity>
+71        <activity
+71-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:31:9-34:52
+72            android:name="com.example.inventorypos.AddEditProductActivity"
+72-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:32:13-51
+73            android:exported="false"
+73-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:33:13-37
+74            android:screenOrientation="portrait" />
+74-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:34:13-49
+75        <activity
+75-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:35:9-38:52
+76            android:name="com.example.inventorypos.ScanBarcodeActivity"
+76-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:36:13-48
+77            android:exported="false"
+77-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:37:13-37
+78            android:screenOrientation="portrait" />
+78-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:38:13-49
+79        <activity
+79-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:39:9-43:57
+80            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+80-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:40:13-74
+81            android:clearTaskOnLaunch="true"
+81-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+82            android:exported="false"
+82-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:41:13-37
+83            android:screenOrientation="portrait"
+83-->C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:42:13-49
+84            android:stateNotNeeded="true"
+84-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+85            android:theme="@style/zxing_CaptureTheme"
+85-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+86            android:windowSoftInputMode="stateAlwaysHidden" />
+86-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+87
+88        <service
+88-->[androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:24:9-28:63
+89            android:name="androidx.room.MultiInstanceInvalidationService"
+89-->[androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:25:13-74
+90            android:directBootAware="true"
+90-->[androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:26:13-43
+91            android:exported="false" />
+91-->[androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:27:13-37
+92
+93        <provider
+93-->[androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+94            android:name="androidx.startup.InitializationProvider"
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+95            android:authorities="com.example.inventorypos.androidx-startup"
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+96            android:exported="false" >
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+97            <meta-data
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+99                android:value="androidx.startup" />
+99-->[androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+100            <meta-data
+100-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+101                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+101-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+102                android:value="androidx.startup" />
+102-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+103        </provider>
+104    </application>
+105
+106</manifest>

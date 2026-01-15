@@ -1,0 +1,4 @@
+#Thu Jan 15 15:30:39 CST 2026
+base.0=C\:\\Users\\duyiliang\\Downloads\\收银系统 - 副本\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

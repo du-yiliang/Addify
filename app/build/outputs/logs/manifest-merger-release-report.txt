@@ -1,0 +1,394 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+MERGED from [androidx.databinding:viewbinding:7.4.2] C:\Users\duyiliang\.gradle\caches\transforms-3\759f16a66ee63f758ade36a5af8b5214\transformed\viewbinding-7.4.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-ktx:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\806069f8edae7a7edb923513855c0d67\transformed\room-ktx-2.5.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:17:1-31:12
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\96ca2b09e9bc10b8106dff9922581adb\transformed\material-1.9.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\duyiliang\.gradle\caches\transforms-3\e8c0283c61e44847dfd638aa92d3d48e\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\duyiliang\.gradle\caches\transforms-3\b2c8560c72772e9043a94629faec1c24\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\duyiliang\.gradle\caches\transforms-3\3e050352d50c5db8d7ab581b0a5992da\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f0a3d342488a5c0d76a3e3f0273d9a37\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\duyiliang\.gradle\caches\transforms-3\bdb0b8d616f633eef4a0aaefdbbaf987\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.6.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6955998462c87de49ccb560d6965b759\transformed\activity-1.6.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dbfe06c9240f4eada76bfc7b20905e7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\e1630a799cde027b1ecb33b4b5c9875b\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\c3e28ea4ed67fce3fdd929090117483f\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\aba10e0500827160e8d30b4a59f8b14c\transformed\lifecycle-viewmodel-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ff67579d9bc1c94e7941f657a5da568e\transformed\lifecycle-viewmodel-savedstate-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\86d8d799734461d067ab285aa464f9d7\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\c1373e81766a0f2bf048c8651cecce3b\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\139e590af6923d81747f01cfad5edf73\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b2a376e46d33e482719393ec26529f23\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b1c148d770ca2412e80c896cd884e372\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\ca47cf3f0418b760c93cdac8770cf1ea\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f52814bbbb0fe9a2656cc3782602798d\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\49ab4dca2fc443cbb9875024dcb20ea4\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\7ff9d7c7442008b7c45dcebac4b1b384\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b8a57c27544184c0402f50e087ac51d9\transformed\core-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:17:1-56:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\5c059441c469be6aa896b25288b4c95c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\9d4fccaa89363acf4f58ade466f254d9\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\7286906294287258d538ebe09ab6f531\transformed\savedstate-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f4c2daa887ab9f39caba20a119bf778b\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.3.1] C:\Users\duyiliang\.gradle\caches\transforms-3\2cfb80a43e2ff3b899d300fb54b9f066\transformed\sqlite-framework-2.3.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.3.1] C:\Users\duyiliang\.gradle\caches\transforms-3\9386466166005a9ce837dfc0b8c9bcf9\transformed\sqlite-2.3.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ccdbeb30b9740fd78e25e9d4628db144\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\fa81d6978c936385d43f4a807a01cf60\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6de171653009ddecfa1b906b40e02800\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\10be67d365014cf11c6a696fa0759cdf\transformed\lifecycle-livedata-core-2.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\af3e2edf551f3c1eefe40e8576a1cc72\transformed\core-runtime-2.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\07235fab63ddb51f0301ec68e1e173bd\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b32385072073958fdcbd8f0c20a48d0d\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\74a09788ea24985ea5fbd209e8472c1b\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\a8f8969fa06e41e580dbad52ddafcf9d\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\390fa600097b3c88e1c5f1ef4d47c3bb\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+	package
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:1-46:12
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:5:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:5:22-62
+uses-feature#android.hardware.camera
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:6:5-85
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+	android:required
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:6:58-82
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:6:19-57
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:7:5-103
+	android:maxSdkVersion
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:7:74-100
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:7:22-73
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:8:5-102
+	android:maxSdkVersion
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:8:73-99
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:8:22-72
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:9:5-102
+	android:maxSdkVersion
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:9:73-99
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:9:22-72
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:10:5-107
+	android:maxSdkVersion
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:10:78-104
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:10:22-77
+application
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:12:5-44:19
+MERGED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:23:5-29:19
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\96ca2b09e9bc10b8106dff9922581adb\transformed\material-1.9.0\AndroidManifest.xml:24:5-20
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\96ca2b09e9bc10b8106dff9922581adb\transformed\material-1.9.0\AndroidManifest.xml:24:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\duyiliang\.gradle\caches\transforms-3\e8c0283c61e44847dfd638aa92d3d48e\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\duyiliang\.gradle\caches\transforms-3\e8c0283c61e44847dfd638aa92d3d48e\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:46:5-54:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:46:5-54:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ccdbeb30b9740fd78e25e9d4628db144\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ccdbeb30b9740fd78e25e9d4628db144\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:requestLegacyExternalStorage
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:18:9-52
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:15:9-41
+	tools:ignore
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:20:9-39
+	tools:targetApi
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:19:9-29
+	android:icon
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:14:9-58
+	android:allowBackup
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:13:9-36
+	android:theme
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:17:9-50
+activity#com.example.inventorypos.MainActivity
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:21:9-30:20
+	android:screenOrientation
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:24:13-49
+	android:exported
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:23:13-36
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:22:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:25:13-29:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:28:17-77
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:28:27-74
+activity#com.example.inventorypos.AddEditProductActivity
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:31:9-34:52
+	android:screenOrientation
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:34:13-49
+	android:exported
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:33:13-37
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:32:13-51
+activity#com.example.inventorypos.ScanBarcodeActivity
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:35:9-38:52
+	android:screenOrientation
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:38:13-49
+	android:exported
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:37:13-37
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:36:13-48
+activity#com.journeyapps.barcodescanner.CaptureActivity
+ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:39:9-43:57
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+	android:clearTaskOnLaunch
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+	android:screenOrientation
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:42:13-49
+		REJECTED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+	android:stateNotNeeded
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+	android:windowSoftInputMode
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+	android:exported
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:41:13-37
+	android:theme
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+	tools:replace
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:43:13-54
+	android:name
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml:40:13-74
+uses-sdk
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:7.4.2] C:\Users\duyiliang\.gradle\caches\transforms-3\759f16a66ee63f758ade36a5af8b5214\transformed\viewbinding-7.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:7.4.2] C:\Users\duyiliang\.gradle\caches\transforms-3\759f16a66ee63f758ade36a5af8b5214\transformed\viewbinding-7.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-ktx:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\806069f8edae7a7edb923513855c0d67\transformed\room-ktx-2.5.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\806069f8edae7a7edb923513855c0d67\transformed\room-ktx-2.5.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\96ca2b09e9bc10b8106dff9922581adb\transformed\material-1.9.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.material:material:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\96ca2b09e9bc10b8106dff9922581adb\transformed\material-1.9.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\duyiliang\.gradle\caches\transforms-3\e8c0283c61e44847dfd638aa92d3d48e\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\duyiliang\.gradle\caches\transforms-3\e8c0283c61e44847dfd638aa92d3d48e\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\duyiliang\.gradle\caches\transforms-3\b2c8560c72772e9043a94629faec1c24\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\duyiliang\.gradle\caches\transforms-3\b2c8560c72772e9043a94629faec1c24\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\duyiliang\.gradle\caches\transforms-3\3e050352d50c5db8d7ab581b0a5992da\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\duyiliang\.gradle\caches\transforms-3\3e050352d50c5db8d7ab581b0a5992da\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f0a3d342488a5c0d76a3e3f0273d9a37\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f0a3d342488a5c0d76a3e3f0273d9a37\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\duyiliang\.gradle\caches\transforms-3\bdb0b8d616f633eef4a0aaefdbbaf987\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\duyiliang\.gradle\caches\transforms-3\bdb0b8d616f633eef4a0aaefdbbaf987\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.6.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6955998462c87de49ccb560d6965b759\transformed\activity-1.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.6.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6955998462c87de49ccb560d6965b759\transformed\activity-1.6.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dbfe06c9240f4eada76bfc7b20905e7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dbfe06c9240f4eada76bfc7b20905e7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\e1630a799cde027b1ecb33b4b5c9875b\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\e1630a799cde027b1ecb33b4b5c9875b\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\c3e28ea4ed67fce3fdd929090117483f\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\c3e28ea4ed67fce3fdd929090117483f\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\aba10e0500827160e8d30b4a59f8b14c\transformed\lifecycle-viewmodel-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\aba10e0500827160e8d30b4a59f8b14c\transformed\lifecycle-viewmodel-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ff67579d9bc1c94e7941f657a5da568e\transformed\lifecycle-viewmodel-savedstate-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ff67579d9bc1c94e7941f657a5da568e\transformed\lifecycle-viewmodel-savedstate-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\86d8d799734461d067ab285aa464f9d7\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\86d8d799734461d067ab285aa464f9d7\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\c1373e81766a0f2bf048c8651cecce3b\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\c1373e81766a0f2bf048c8651cecce3b\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\139e590af6923d81747f01cfad5edf73\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\139e590af6923d81747f01cfad5edf73\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b2a376e46d33e482719393ec26529f23\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b2a376e46d33e482719393ec26529f23\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b1c148d770ca2412e80c896cd884e372\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b1c148d770ca2412e80c896cd884e372\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\ca47cf3f0418b760c93cdac8770cf1ea\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\ca47cf3f0418b760c93cdac8770cf1ea\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f52814bbbb0fe9a2656cc3782602798d\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f52814bbbb0fe9a2656cc3782602798d\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\49ab4dca2fc443cbb9875024dcb20ea4\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\49ab4dca2fc443cbb9875024dcb20ea4\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\7ff9d7c7442008b7c45dcebac4b1b384\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\7ff9d7c7442008b7c45dcebac4b1b384\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b8a57c27544184c0402f50e087ac51d9\transformed\core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b8a57c27544184c0402f50e087ac51d9\transformed\core-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\5c059441c469be6aa896b25288b4c95c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\5c059441c469be6aa896b25288b4c95c\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\9d4fccaa89363acf4f58ade466f254d9\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\9d4fccaa89363acf4f58ade466f254d9\transformed\lifecycle-runtime-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\7286906294287258d538ebe09ab6f531\transformed\savedstate-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\7286906294287258d538ebe09ab6f531\transformed\savedstate-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f4c2daa887ab9f39caba20a119bf778b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\f4c2daa887ab9f39caba20a119bf778b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.1] C:\Users\duyiliang\.gradle\caches\transforms-3\2cfb80a43e2ff3b899d300fb54b9f066\transformed\sqlite-framework-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.1] C:\Users\duyiliang\.gradle\caches\transforms-3\2cfb80a43e2ff3b899d300fb54b9f066\transformed\sqlite-framework-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.1] C:\Users\duyiliang\.gradle\caches\transforms-3\9386466166005a9ce837dfc0b8c9bcf9\transformed\sqlite-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.1] C:\Users\duyiliang\.gradle\caches\transforms-3\9386466166005a9ce837dfc0b8c9bcf9\transformed\sqlite-2.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ccdbeb30b9740fd78e25e9d4628db144\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\ccdbeb30b9740fd78e25e9d4628db144\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\fa81d6978c936385d43f4a807a01cf60\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\fa81d6978c936385d43f4a807a01cf60\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6de171653009ddecfa1b906b40e02800\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6de171653009ddecfa1b906b40e02800\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\10be67d365014cf11c6a696fa0759cdf\transformed\lifecycle-livedata-core-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] C:\Users\duyiliang\.gradle\caches\transforms-3\10be67d365014cf11c6a696fa0759cdf\transformed\lifecycle-livedata-core-2.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\af3e2edf551f3c1eefe40e8576a1cc72\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] C:\Users\duyiliang\.gradle\caches\transforms-3\af3e2edf551f3c1eefe40e8576a1cc72\transformed\core-runtime-2.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\07235fab63ddb51f0301ec68e1e173bd\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\07235fab63ddb51f0301ec68e1e173bd\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b32385072073958fdcbd8f0c20a48d0d\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\b32385072073958fdcbd8f0c20a48d0d\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\74a09788ea24985ea5fbd209e8472c1b\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\74a09788ea24985ea5fbd209e8472c1b\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\a8f8969fa06e41e580dbad52ddafcf9d\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\duyiliang\.gradle\caches\transforms-3\a8f8969fa06e41e580dbad52ddafcf9d\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\390fa600097b3c88e1c5f1ef4d47c3bb\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\390fa600097b3c88e1c5f1ef4d47c3bb\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+		ADDED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\duyiliang\Downloads\收银系统 - 副本\app\src\main\AndroidManifest.xml
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.5.2] C:\Users\duyiliang\.gradle\caches\transforms-3\e89380e592671016369309c965aca57e\transformed\room-runtime-2.5.2\AndroidManifest.xml:25:13-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\duyiliang\.gradle\caches\transforms-3\d5f3d67a502c0cd644fe6ceeec5d4d12\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\duyiliang\.gradle\caches\transforms-3\2dfa71af9bee3680306de911b0d6d834\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+permission#com.example.inventorypos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.inventorypos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] C:\Users\duyiliang\.gradle\caches\transforms-3\6492d4be1dafc14eeb126acfa6937b10\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+uses-feature#android.hardware.camera.front
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+uses-feature#android.hardware.camera.autofocus
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+uses-feature#android.hardware.camera.flash
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+uses-feature#android.hardware.screen.landscape
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+uses-feature#android.hardware.wifi
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\duyiliang\.gradle\caches\transforms-3\61743ed594a33ce7b94a0ef1bf25d19e\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\duyiliang\.gradle\caches\transforms-3\bb5b42d5797c4ee7606f08b968644baa\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78

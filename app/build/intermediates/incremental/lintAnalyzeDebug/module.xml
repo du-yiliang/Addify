@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="C:\Users\duyiliang\Downloads\收银系统 - 副本\app"
+    name=":app"
+    type="APP"
+    maven="收银系统 - 副本:app:"
+    gradle="7.4.2"
+    buildFolder="build"
+    bootClassPath="C:\Users\duyiliang\Downloads\收银系统 - 副本\android-sdk\platforms\android-33\android.jar;C:\Users\duyiliang\Downloads\收银系统 - 副本\android-sdk\build-tools\30.0.3\core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-33"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="debug"/>
+</lint-module>
